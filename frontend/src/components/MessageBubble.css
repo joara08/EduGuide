@@ -1,0 +1,133 @@
+.message-bubble {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-bubble.user {
+  justify-content: flex-end;
+}
+
+.message-bubble.assistant {
+  justify-content: flex-start;
+}
+
+.message-avatar {
+  font-size: 2rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.message-content {
+  max-width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.message-text {
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.message-bubble.user .message-content {
+  align-items: flex-end;
+}
+
+.message-bubble.user .message-text {
+  background: #667eea;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.message-bubble.assistant .message-content {
+  align-items: flex-start;
+}
+
+.message-bubble.assistant .message-text {
+  background: white;
+  color: #333;
+  border: 1px solid #e0e0e0;
+  border-bottom-left-radius: 4px;
+}
+
+.message-sources {
+  margin-top: 0.5rem;
+}
+
+.sources-toggle {
+  background: #f0f4ff;
+  color: #667eea;
+  border: 1px solid #667eea;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+
+.sources-toggle:hover {
+  background: #e0e7ff;
+}
+
+.sources-list {
+  margin-top: 0.5rem;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.source-item {
+  padding: 1rem;
+  background: white;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  border-left: 3px solid #667eea;
+}
+
+.source-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.source-header strong {
+  color: #333;
+}
+
+.source-page {
+  color: #667eea;
+  font-size: 0.9rem;
+  background: #e0e7ff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+}
+
+.source-preview {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+}
